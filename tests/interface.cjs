@@ -20,7 +20,7 @@ assert.equal(d.querySelectorAll('h1').length,2); // includes the generated print
 d.querySelector('#tab-community').click();d.querySelector('#use-topic').click();
 assert.equal(d.querySelector('#inquiry').value,'speaking');
 assert.ok(d.querySelector('#brief-text').value.includes('Give people a reason to return.'));
-assert.ok(d.querySelector('#next-contact').href.includes('kepplerspeakers.com'));
+assert.ok(d.querySelector('#next-contact').href.startsWith('mailto:gbellamy@gmail.com'));
 d.querySelector('#tab-community').dispatchEvent(new w.KeyboardEvent('keydown',{key:'Home',bubbles:true}));
 assert.equal(d.querySelector('#tab-ai').getAttribute('aria-selected'),'true');
 d.querySelector('#use-topic').click();assert.ok(d.querySelector('#brief-text').value.includes('Make AI useful.'));
