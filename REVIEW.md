@@ -9,7 +9,7 @@ The previous site is a useful personal archive but asks the prospective buyer to
 - Leads with Gordon's name, real USC portrait, a present-tense purpose and separate speaking/board paths.
 - Places public recordings near the top. UConn video is opt-in with an external fallback; Microsoft fireside and Digital Civics links are distinct.
 - Three proposed keynote briefs pair an audience with concrete discussion goals. These are offers to tailor, not claims that Gordon has already delivered newly titled talks.
-- Paid speaking inquiries route to Gordon's existing Keppler profile. No fees or availability are invented.
+- Paid speaking inquiries go to Gordon directly (gbellamy@gmail.com). Keppler Speakers closed in December 2026. No fees or availability are invented.
 - Board section focuses on product/audience, creative trust and talent/community. Wave service is presented with dated public evidence, not an unverified current tenure.
 - Inquiry builder creates editable text locally. Board mailto opens a draft for the visitor; it sends nothing. Speaking route points to the bureau, not an unconnected form endpoint.
 - Short bio copy and printable introduction include the selected theme or board perspective and current editable inquiry.
