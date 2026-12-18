@@ -12,7 +12,7 @@ Static site: index.html, site.css, site.js and media-data.js. No package install
 - eyes.html: existing eye-gaze archive
 - hello.html: existing welcome for Joey
 
-The 49-record collection merges one duplicate, corrects MDEV's event year and the Digital Civics URL, and labels records without public references. See REVIEW.md for the critique, source evidence, remaining opportunities, and validation limits.
+The 53-record collection (four 2026 entries added through the November 27 Bloomberg Television appearance) merges one duplicate, corrects MDEV's event year and the Digital Civics URL, and labels records without public references. See REVIEW.md for the critique, source evidence, remaining opportunities, and validation limits.
 
 ## Local checks
 JavaScript syntax: node --check site.js

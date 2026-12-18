@@ -5,7 +5,7 @@ const dom=new JSDOM(html,{url:'http://localhost/media-log/',runScripts:'outside-
 Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async t=>{copied=t}}});w.print=()=>printed++;
 w.HTMLElement.prototype.scrollIntoView=function(){};
 for(const f of ['media-data.js','site.js'])w.eval(fs.readFileSync(path.join(root,f),'utf8'));
-assert.equal(w.MEDIA_ENTRIES.length,49);assert.equal(d.querySelectorAll('.record-item').length,8);
+assert.equal(w.MEDIA_ENTRIES.length,53);assert.equal(d.querySelectorAll('.record-item').length,8);
 d.querySelector('[data-filter="screen"]').click();assert.ok([...d.querySelectorAll('.record-item h3')].some(x=>x.textContent.includes('High Score')));
 const q=d.querySelector('#search');q.value='nothing matches 123456';q.dispatchEvent(new w.Event('input'));assert.ok(d.querySelector('.empty'));assert.ok(d.querySelector('#more-records').hidden);
 q.value='';q.dispatchEvent(new w.Event('input'));d.querySelector('[data-filter="all"]').click();d.querySelector('#more-records').click();assert.equal(d.querySelectorAll('.record-item').length,16);
