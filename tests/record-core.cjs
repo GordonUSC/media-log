@@ -20,14 +20,14 @@ search('gAmInG  everyone');assert.equal(rendered.length,1);assert.ok(rendered[0]
 search('Valuéd  Cívics');assert.equal(rendered.length,1);
 search('not-a-real-entry-999999');assert.equal(rendered.length,0);assert.ok(markup.includes('Clear search &amp; filters')||markup.includes('Clear search & filters'));assert.equal(more.hidden,true);assert.equal(reset.hidden,false);
 reset.onclick();assert.equal(q.value,'');assert.equal(state.activeElement,q);assert.equal(rendered.length,8);assert.equal(reset.hidden,true);assert.equal(context.location.searchParams.has('q'),false);
-filters.find(f=>f.dataset.filter==='screen').onclick();assert.equal(rendered.length,7);assert.equal(more.hidden,true);assert.equal(context.location.searchParams.get('media'),'screen');assert.equal(filters[2].attrs['aria-pressed'],'true');
+filters.find(f=>f.dataset.filter==='screen').onclick();assert.equal(rendered.length,8);assert.equal(more.hidden,true);assert.equal(context.location.searchParams.get('media'),'screen');assert.equal(filters[2].attrs['aria-pressed'],'true');
 reset.onclick();rendered[0].open=true;more.onclick();assert.equal(rendered.length,16);assert.ok(rendered[0].open);assert.equal(state.activeElement,rendered[8].heading);assert.ok(markup.includes('(opens in a new tab)'));
 context.location.hash='about';events.popstate();assert.equal(rendered.length,16);assert.ok(rendered[0].open);
 context.location.hash='record';events.popstate();assert.equal(rendered.length,16);
-for(let i=0;i<5;i++)more.onclick();assert.equal(rendered.length,49);assert.equal(more.hidden,true);assert.equal(more.textContent,'Show 0 more appearances');
+for(let i=0;i<5;i++)more.onclick();assert.equal(rendered.length,53);assert.equal(more.hidden,true);assert.equal(more.textContent,'Show 0 more appearances');
 context.location=new URL('http://localhost/?media=screen&q=Netflix');events.popstate();assert.equal(rendered.length,1);assert.ok(rendered[0].heading.textContent.includes('High Score'));
 context.location=new URL('http://localhost/?media=invalid&q=%3Cscript%3E');events.popstate();assert.equal(filters[0].attrs['aria-pressed'],'true');assert.equal(rendered.length,0);assert.equal(markup.includes('<script>'),false);
-context.location=new URL('http://localhost/?media=screen&q=Netflix');events.popstate();q.value='';q.oninput();assert.equal(rendered.length,7);
+context.location=new URL('http://localhost/?media=screen&q=Netflix');events.popstate();q.value='';q.oninput();assert.equal(rendered.length,8);
 for(const file of ['index.html','archive.html']){const html=read(file),ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]));for(const m of html.matchAll(/<a\b[^>]*href="#([^"]+)"/g))assert.ok(ids.has(m[1]),`${file}: missing #${m[1]}`);for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g))if(!m[1].includes('application/ld+json'))new vm.Script(m[2]);}
 assert.ok(read('index.html').includes('href="#record">Media record'));
 assert.ok(read('archive.html').includes('id="record"'));assert.ok(read('archive.html').includes('id="archive-reset"'));
